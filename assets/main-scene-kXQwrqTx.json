@@ -1,0 +1,2126 @@
+{
+    "name": "Main Scene",
+    "created": "2015-09-30T09:01:59.840Z",
+    "settings": {
+        "priority_scripts": [],
+        "physics": {
+            "gravity": [
+                0,
+                -9.8,
+                0
+            ]
+        },
+        "render": {
+            "fog_end": 1000,
+            "fog_start": 1,
+            "global_ambient": [
+                0.1568627450980392,
+                0.23529411764705882,
+                0.3137254901960784
+            ],
+            "tonemapping": 0,
+            "fog_color": [
+                0,
+                0,
+                0
+            ],
+            "fog": "none",
+            "skybox": null,
+            "fog_density": 0.01,
+            "gamma_correction": 1,
+            "exposure": 1.5,
+            "lightmapSizeMultiplier": 16,
+            "lightmapMaxResolution": 2048,
+            "lightmapMode": 0,
+            "skyboxIntensity": 1,
+            "skyboxMip": 0,
+            "skyboxRotation": [
+                0,
+                0,
+                0
+            ],
+            "lightmapFilterEnabled": false,
+            "lightmapFilterRange": 10,
+            "lightmapFilterSmoothness": 0.2,
+            "ambientBake": false,
+            "ambientBakeNumSamples": 1,
+            "ambientBakeSpherePart": 0.4,
+            "ambientBakeOcclusionBrightness": 0,
+            "ambientBakeOcclusionContrast": 0,
+            "clusteredLightingEnabled": true,
+            "lightingCells": [
+                10,
+                3,
+                10
+            ],
+            "lightingMaxLightsPerCell": 255,
+            "lightingCookieAtlasResolution": 2048,
+            "lightingShadowAtlasResolution": 2048,
+            "lightingShadowType": 0,
+            "lightingCookiesEnabled": false,
+            "lightingAreaLightsEnabled": false,
+            "lightingShadowsEnabled": true,
+            "skyType": "infinite",
+            "skyMeshPosition": [
+                0,
+                0,
+                0
+            ],
+            "skyMeshRotation": [
+                0,
+                0,
+                0
+            ],
+            "skyMeshScale": [
+                100,
+                100,
+                100
+            ],
+            "skyCenter": [
+                0,
+                0.1,
+                0
+            ],
+            "skyDepthWrite": false,
+            "lightingMaxLights": 255,
+            "gsplatRadialSorting": false,
+            "gsplatLodUpdateDistance": 1,
+            "gsplatLodUpdateAngle": 90,
+            "gsplatLodBehindPenalty": 1.5,
+            "gsplatLodUnderfillLimit": 0,
+            "gsplatSplatBudget": 1000000,
+            "gsplatSplatBudgetMode": "target",
+            "gsplatAlphaClip": 0.3,
+            "gsplatAlphaClipForward": 0.00392156862745098,
+            "gsplatMinPixelSize": 2,
+            "gsplatMinContribution": 3,
+            "gsplatFoveationStrength": 0,
+            "gsplatFoveationCenter": 0.3,
+            "gsplatAntiAlias": false,
+            "gsplatUseFog": true,
+            "gsplatColorUpdateAngle": 10,
+            "gsplatCooldownTicks": 100,
+            "gsplatDataFormat": "compact",
+            "gsplatEnableIds": false,
+            "gsplatLodMode": "distance",
+            "gsplatUseTonemap": true
+        }
+    },
+    "entities": {
+        "e8ae4254-6751-11e5-bd2a-8438356164ca": {
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "name": "Scene",
+            "parent": null,
+            "resource_id": "e8ae4254-6751-11e5-bd2a-8438356164ca",
+            "labels": [],
+            "enabled": true,
+            "components": {
+                "pack": {}
+            },
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "children": [
+                "9ce8448e-e213-4551-b77e-0db8cfa78c90",
+                "9b6d4869-79f8-4840-a723-041a44da3691",
+                "b51edc8b-9bbb-47a9-8205-f9476855ca7f",
+                "a13b9db9-5240-4af0-b5f3-4fdc3e51bc15",
+                "de4f5187-5704-4eed-8b4f-bd0077965e8d"
+            ],
+            "template": null,
+            "tags": []
+        },
+        "9ce8448e-e213-4551-b77e-0db8cfa78c90": {
+            "name": "Directional Light",
+            "tags": [],
+            "enabled": true,
+            "resource_id": "9ce8448e-e213-4551-b77e-0db8cfa78c90",
+            "parent": "e8ae4254-6751-11e5-bd2a-8438356164ca",
+            "children": [],
+            "position": [
+                3.3439993858337402,
+                2.8383686542510986,
+                4.001495361328125
+            ],
+            "rotation": [
+                46.5000018250099,
+                21.450000552496295,
+                8.400389263407218e-7
+            ],
+            "scale": [
+                0.9999999791825828,
+                0.999999990659159,
+                1.0000000149856965
+            ],
+            "components": {
+                "light": {
+                    "enabled": true,
+                    "type": "directional",
+                    "bake": false,
+                    "bakeArea": 0,
+                    "bakeNumSamples": 1,
+                    "bakeDir": true,
+                    "affectDynamic": true,
+                    "affectLightmapped": false,
+                    "affectSpecularity": true,
+                    "color": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "intensity": 1,
+                    "castShadows": false,
+                    "shadowUpdateMode": 2,
+                    "shadowType": 0,
+                    "vsmBlurMode": 1,
+                    "vsmBlurSize": 11,
+                    "vsmBias": 0.01,
+                    "shadowDistance": 16,
+                    "shadowIntensity": 1,
+                    "shadowResolution": 1024,
+                    "numCascades": 1,
+                    "cascadeDistribution": 0.5,
+                    "shadowBias": 0.2,
+                    "normalOffsetBias": 0.05,
+                    "penumbraSize": 1,
+                    "penumbraFalloff": 1,
+                    "range": 8,
+                    "falloffMode": 0,
+                    "innerConeAngle": 40,
+                    "outerConeAngle": 45,
+                    "shape": 0,
+                    "cookieAsset": null,
+                    "cookie": null,
+                    "cookieIntensity": 1,
+                    "cookieFalloff": true,
+                    "cookieChannel": "rgb",
+                    "cookieAngle": 0,
+                    "cookieScale": [
+                        1,
+                        1
+                    ],
+                    "cookieOffset": [
+                        0,
+                        0
+                    ],
+                    "isStatic": false,
+                    "layers": [
+                        0
+                    ]
+                }
+            },
+            "template": null,
+            "template_id": null,
+            "template_ent_ids": null
+        },
+        "45c5f318-418c-4856-97b0-314d471caedb": {
+            "name": "Camera",
+            "tags": [],
+            "enabled": true,
+            "resource_id": "45c5f318-418c-4856-97b0-314d471caedb",
+            "parent": "e52b0aa2-2177-43d9-a3df-e26f6f194e36",
+            "children": [],
+            "position": [
+                -9.410005330666252e-9,
+                0.07815378247220062,
+                0.07832736347122293
+            ],
+            "rotation": [
+                -177.0892012197104,
+                0.000006883343386694543,
+                179.999999999997
+            ],
+            "scale": [
+                0.9999999999999929,
+                1.0000000061269148,
+                1.0000000061269074
+            ],
+            "components": {
+                "camera": {
+                    "enabled": true,
+                    "clearColorBuffer": true,
+                    "clearColor": [
+                        0.118,
+                        0.118,
+                        0.118,
+                        1
+                    ],
+                    "clearDepthBuffer": true,
+                    "renderSceneDepthMap": false,
+                    "renderSceneColorMap": false,
+                    "projection": 0,
+                    "fov": 45,
+                    "frustumCulling": true,
+                    "orthoHeight": 4,
+                    "nearClip": 0.1,
+                    "farClip": 1000,
+                    "priority": 0,
+                    "rect": [
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "offscreen": null,
+                    "layers": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4
+                    ],
+                    "toneMapping": 0,
+                    "gammaCorrection": 1
+                },
+                "script": {
+                    "enabled": true,
+                    "order": [
+                        "followCamera"
+                    ],
+                    "scripts": {
+                        "followCamera": {
+                            "enabled": true,
+                            "attributes": {
+                                "target": null,
+                                "distance": 0
+                            }
+                        }
+                    }
+                }
+            },
+            "template": null,
+            "template_id": null,
+            "template_ent_ids": null
+        },
+        "9b6d4869-79f8-4840-a723-041a44da3691": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "e8ae4254-6751-11e5-bd2a-8438356164ca",
+            "children": [
+                "3da616f2-2b1f-490a-8846-56693e1afdbd"
+            ],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                -90,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": 322908752,
+            "template_ent_ids": {
+                "9b6d4869-79f8-4840-a723-041a44da3691": "6b053560-9dae-422e-ac11-fa583564efdb",
+                "3da616f2-2b1f-490a-8846-56693e1afdbd": "3444dbf1-ab61-4a14-9972-8e684212bec5",
+                "9844e10c-8a24-4ca8-835d-62842d120bbc": "59b2fc4b-675f-45ab-9e80-a64561a84ae7",
+                "770829ad-8384-432c-892b-5029087e8fec": "d7ef40f5-7368-4467-9c08-ef0136559ee9",
+                "d6c1299c-a0f3-47c4-b187-b2518b8dd638": "83b914c1-eb3d-4382-842d-82022f4ecc34",
+                "4c2d8a7d-b2b4-4652-a627-4fc4f9b52b9c": "63f046a7-de54-43e4-90d3-1f62f9313e51",
+                "c035ba9d-84b1-4c81-8303-915c5c337ba5": "8e114c83-900d-4496-94fc-c942a1ceb40f",
+                "2ec3dc15-72a2-43b3-a710-3164f5efde14": "99e19812-a0aa-4125-ba84-480224874faf",
+                "09dfa162-aceb-4bb8-8d79-3438b9020ed4": "eb6892c9-a2b7-4542-8b0e-a09ec8663ddf",
+                "e52b0aa2-2177-43d9-a3df-e26f6f194e36": "74dd4886-ddbe-42ea-8072-6177fc5e7dfa",
+                "900d2cce-4de5-470a-9db2-2fbacaf6d5b7": "93ec919a-6406-4260-a721-d09845b7028e",
+                "d1633c39-7adc-4b0c-adc0-b665e1b5d98d": "a1c8ef76-5999-423b-9144-a025d6979924",
+                "d0dfb71e-0453-4cf1-bde9-ac6af6fe0f43": "7502f5ea-b3d1-4f0e-887e-fc7ee7bec121",
+                "ca57e37e-afe9-479f-94b0-de6c252b7b21": "d9b13ec0-2d28-4218-83ac-d4f6608cbd81",
+                "2728d5df-e18b-4d39-adcf-c6f72d2b83c9": "6e5a2961-3849-44d7-bdde-677f34f02cca",
+                "ba248111-343a-41ba-a0b3-635597ff5786": "d01dd6ba-7429-4a52-a044-627c3bbaf3a5",
+                "1649ae91-158d-42dd-b3f4-c6b677a64b24": "41cb6078-c8ee-4a81-8565-3846e6c14051",
+                "39a8d94a-1b01-4b11-b6e0-7987ea0a0617": "66b12a27-d7f2-4e16-9793-f7019eb37cde",
+                "db3ba41f-c6f9-4384-8c77-f9f597861667": "341548d2-3a03-405a-a067-77e7197ac4f0",
+                "18db317f-ee33-49d4-9a16-f2156bf92058": "454709f1-4be3-4fef-9bd2-429182f6cc75",
+                "71200244-539b-4337-845d-05c9261e82f5": "fe57148a-fccd-43a2-b325-05c41cae23d1",
+                "30635a80-5907-4c8b-aca7-7606ed0ab206": "6ca1d60e-7abd-491f-9ac4-311b965c22a1",
+                "45ba62a5-5845-44a8-9102-ca5d2f0e3398": "46fad807-6379-487e-bdb3-84c98eaca2f3",
+                "3dc8855e-b42f-46f0-a199-fc446ce8cde6": "13650b2b-28c8-4411-88a2-0d2de761dafd",
+                "d3bca28d-dfe2-4c7e-9864-d49c0232c21c": "538223fd-3a8b-499b-bb07-af5ee8b73495",
+                "ac5469fb-2cba-4191-a469-7889b533e96e": "ecb9396b-3c60-40ae-aedb-53fb131984d1",
+                "68077cb9-b23f-4eac-b7b2-75df9fd6dc61": "90bb4c52-6491-4f45-bd1c-948ac8d34dd5",
+                "7d98c6e5-b454-4647-93f0-8c6b4fc5a5a3": "62c7ee81-a6e2-4e35-9509-1ddd8220d04d",
+                "e2b0b843-8429-4116-9da7-f3a98ad74625": "cbc5f2b5-4358-4274-9ecd-5c5f8d084c02",
+                "c3078761-c38c-443f-b4a9-1681e5cb1fec": "342fc6c6-c3c3-4754-a057-0bd41c5ae7b5",
+                "b7a202f4-835b-4319-baf2-3680395fa562": "497fcf0e-ca60-4e56-b00a-0ef389b3371d",
+                "284f0fbd-e1fe-467b-bf7a-6cbe4942bdbe": "07b732a0-6415-43f3-ab70-2b06d18aeb59",
+                "3393def1-3c77-47a2-b23d-e5b7b8d4758c": "7d2d6593-874d-4ff1-89bb-b8f557ed6ce5",
+                "e5beccda-fee0-498c-a61e-d99885901851": "870e77ac-8fa2-4aee-9a78-a5099c71341f",
+                "ccf3f5c7-22e3-4b7a-8681-0140162ac34b": "47c2f0d4-51aa-41f9-91db-5cf9628f9a00",
+                "e605aefd-e65b-47a6-b005-8ac04bb60a2b": "522d0792-838b-4dc2-87f4-9c315677ea47",
+                "30e898be-f271-445c-b21f-ae04c27ae01d": "6394b0d3-b65c-4004-9ba6-1f3f0bc5f8a5",
+                "7cd26e36-e694-4fd1-a1b1-ec77b1f992db": "c4424912-b36e-4a49-8980-d441e0135292",
+                "78e9f3e0-8771-46db-abbf-31fbbfdc5d1e": "17eff3dc-d908-4909-9c8f-54d054b1b0f8",
+                "5884469e-4c10-475a-bdaa-c59d6a1630e3": "48090cf8-6462-47f1-acff-029da132e868",
+                "85908658-aef5-482c-b8ee-25ff16e7b191": "d3cafc79-4e46-458b-b3ff-6a925354df1a"
+            },
+            "components": {
+                "script": {
+                    "enabled": true,
+                    "order": [
+                        "movement"
+                    ],
+                    "scripts": {
+                        "movement": {
+                            "enabled": true,
+                            "attributes": {
+                                "headBone": "e52b0aa2-2177-43d9-a3df-e26f6f194e36",
+                                "leftHand": "ba248111-343a-41ba-a0b3-635597ff5786",
+                                "rightHand": "e2b0b843-8429-4116-9da7-f3a98ad74625",
+                                "fingerCurlAngle": 70,
+                                "thumbCurlAngle": 40,
+                                "elbowDrop": 0.08,
+                                "headCamera": "45c5f318-418c-4856-97b0-314d471caedb",
+                                "neckBone": "09dfa162-aceb-4bb8-8d79-3438b9020ed4",
+                                "leftShoulder": "d0dfb71e-0453-4cf1-bde9-ac6af6fe0f43",
+                                "leftUpperArm": "ca57e37e-afe9-479f-94b0-de6c252b7b21",
+                                "leftLowerArm": "2728d5df-e18b-4d39-adcf-c6f72d2b83c9",
+                                "rightShoulder": "ac5469fb-2cba-4191-a469-7889b533e96e",
+                                "rightUpperArm": "68077cb9-b23f-4eac-b7b2-75df9fd6dc61",
+                                "rightLowerArm": "7d98c6e5-b454-4647-93f0-8c6b4fc5a5a3",
+                                "leftIndex1": "1649ae91-158d-42dd-b3f4-c6b677a64b24",
+                                "leftIndex2": "39a8d94a-1b01-4b11-b6e0-7987ea0a0617",
+                                "leftIndex3": "db3ba41f-c6f9-4384-8c77-f9f597861667",
+                                "leftPinkie1": "18db317f-ee33-49d4-9a16-f2156bf92058",
+                                "leftPinkie2": "71200244-539b-4337-845d-05c9261e82f5",
+                                "leftPinkie3": "30635a80-5907-4c8b-aca7-7606ed0ab206",
+                                "leftThumb1": "45ba62a5-5845-44a8-9102-ca5d2f0e3398",
+                                "leftThumb2": "3dc8855e-b42f-46f0-a199-fc446ce8cde6",
+                                "leftThumb3": "d3bca28d-dfe2-4c7e-9864-d49c0232c21c",
+                                "rightIndex1": "c3078761-c38c-443f-b4a9-1681e5cb1fec",
+                                "rightIndex2": "b7a202f4-835b-4319-baf2-3680395fa562",
+                                "rightIndex3": "284f0fbd-e1fe-467b-bf7a-6cbe4942bdbe",
+                                "rightPinkie1": "3393def1-3c77-47a2-b23d-e5b7b8d4758c",
+                                "rightPinkie2": "e5beccda-fee0-498c-a61e-d99885901851",
+                                "rightPinkie3": "ccf3f5c7-22e3-4b7a-8681-0140162ac34b",
+                                "rightThumb1": "e605aefd-e65b-47a6-b005-8ac04bb60a2b",
+                                "rightThumb2": "30e898be-f271-445c-b21f-ae04c27ae01d",
+                                "rightThumb3": "7cd26e36-e694-4fd1-a1b1-ec77b1f992db",
+                                "playerRoot": "9844e10c-8a24-4ca8-835d-62842d120bbc",
+                                "leftHandCollider": "ba248111-343a-41ba-a0b3-635597ff5786",
+                                "rightHandCollider": "e2b0b843-8429-4116-9da7-f3a98ad74625",
+                                "locomotionEnabled": true,
+                                "locomotionMultiplier": 1,
+                                "maxLocomotionSpeed": 8
+                            }
+                        }
+                    }
+                },
+                "rigidbody": {
+                    "enabled": true,
+                    "type": "static",
+                    "mass": 1,
+                    "linearDamping": 0,
+                    "angularDamping": 0,
+                    "linearFactor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "angularFactor": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "friction": 0.5,
+                    "restitution": 0.5,
+                    "rollingFriction": 0,
+                    "gravityScale": 1
+                }
+            },
+            "resource_id": "9b6d4869-79f8-4840-a723-041a44da3691",
+            "name": "gilla_model_from_website"
+        },
+        "3da616f2-2b1f-490a-8846-56693e1afdbd": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "9b6d4869-79f8-4840-a723-041a44da3691",
+            "children": [
+                "9844e10c-8a24-4ca8-835d-62842d120bbc"
+            ],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                90,
+                0,
+                0
+            ],
+            "scale": [
+                0.01,
+                0.01,
+                0.01
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "3da616f2-2b1f-490a-8846-56693e1afdbd",
+            "name": "Gilla_PlayerModel.fbx"
+        },
+        "9844e10c-8a24-4ca8-835d-62842d120bbc": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "3da616f2-2b1f-490a-8846-56693e1afdbd",
+            "children": [
+                "770829ad-8384-432c-892b-5029087e8fec"
+            ],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "9844e10c-8a24-4ca8-835d-62842d120bbc",
+            "name": "RootNode"
+        },
+        "770829ad-8384-432c-892b-5029087e8fec": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "9844e10c-8a24-4ca8-835d-62842d120bbc",
+            "children": [
+                "d6c1299c-a0f3-47c4-b187-b2518b8dd638"
+            ],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                -90,
+                0,
+                0
+            ],
+            "scale": [
+                100,
+                100,
+                100
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "770829ad-8384-432c-892b-5029087e8fec",
+            "name": "Gilla_Rig"
+        },
+        "d6c1299c-a0f3-47c4-b187-b2518b8dd638": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "770829ad-8384-432c-892b-5029087e8fec",
+            "children": [
+                "4c2d8a7d-b2b4-4652-a627-4fc4f9b52b9c",
+                "78e9f3e0-8771-46db-abbf-31fbbfdc5d1e",
+                "5884469e-4c10-475a-bdaa-c59d6a1630e3",
+                "85908658-aef5-482c-b8ee-25ff16e7b191"
+            ],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "d6c1299c-a0f3-47c4-b187-b2518b8dd638",
+            "name": "Object_4"
+        },
+        "4c2d8a7d-b2b4-4652-a627-4fc4f9b52b9c": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "d6c1299c-a0f3-47c4-b187-b2518b8dd638",
+            "children": [
+                "c035ba9d-84b1-4c81-8303-915c5c337ba5"
+            ],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "4c2d8a7d-b2b4-4652-a627-4fc4f9b52b9c",
+            "name": "_rootJoint"
+        },
+        "c035ba9d-84b1-4c81-8303-915c5c337ba5": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "4c2d8a7d-b2b4-4652-a627-4fc4f9b52b9c",
+            "children": [
+                "2ec3dc15-72a2-43b3-a710-3164f5efde14"
+            ],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                -3.03321e-21,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "c035ba9d-84b1-4c81-8303-915c5c337ba5",
+            "name": "root_00"
+        },
+        "2ec3dc15-72a2-43b3-a710-3164f5efde14": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "c035ba9d-84b1-4c81-8303-915c5c337ba5",
+            "children": [
+                "09dfa162-aceb-4bb8-8d79-3438b9020ed4",
+                "d0dfb71e-0453-4cf1-bde9-ac6af6fe0f43",
+                "ac5469fb-2cba-4191-a469-7889b533e96e"
+            ],
+            "position": [
+                0,
+                0.00899994,
+                0.399126
+            ],
+            "rotation": [
+                90,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "2ec3dc15-72a2-43b3-a710-3164f5efde14",
+            "name": "spine_01"
+        },
+        "09dfa162-aceb-4bb8-8d79-3438b9020ed4": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "2ec3dc15-72a2-43b3-a710-3164f5efde14",
+            "children": [
+                "e52b0aa2-2177-43d9-a3df-e26f6f194e36"
+            ],
+            "position": [
+                0,
+                0.351,
+                0.0018
+            ],
+            "rotation": [
+                24.5196,
+                0.00000560144,
+                0.00000255504
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "09dfa162-aceb-4bb8-8d79-3438b9020ed4",
+            "name": "neck_02"
+        },
+        "e52b0aa2-2177-43d9-a3df-e26f6f194e36": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "09dfa162-aceb-4bb8-8d79-3438b9020ed4",
+            "children": [
+                "900d2cce-4de5-470a-9db2-2fbacaf6d5b7",
+                "d1633c39-7adc-4b0c-adc0-b665e1b5d98d",
+                "45c5f318-418c-4856-97b0-314d471caedb"
+            ],
+            "position": [
+                -4.54202e-15,
+                0.11277,
+                2.6077e-8
+            ],
+            "rotation": [
+                -21.6088,
+                2.42931e-7,
+                -0.00000253491
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "e52b0aa2-2177-43d9-a3df-e26f6f194e36",
+            "name": "head_03"
+        },
+        "900d2cce-4de5-470a-9db2-2fbacaf6d5b7": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "e52b0aa2-2177-43d9-a3df-e26f6f194e36",
+            "children": [],
+            "position": [
+                0.0558,
+                0.0837598,
+                0.0876596
+            ],
+            "rotation": [
+                92.9108,
+                0.00000865142,
+                180
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "900d2cce-4de5-470a-9db2-2fbacaf6d5b7",
+            "name": "eye_L_04"
+        },
+        "d1633c39-7adc-4b0c-adc0-b665e1b5d98d": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "e52b0aa2-2177-43d9-a3df-e26f6f194e36",
+            "children": [],
+            "position": [
+                -0.0558,
+                0.0837598,
+                0.0876596
+            ],
+            "rotation": [
+                92.9108,
+                0.00000865142,
+                180
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "d1633c39-7adc-4b0c-adc0-b665e1b5d98d",
+            "name": "eye_R_05"
+        },
+        "d0dfb71e-0453-4cf1-bde9-ac6af6fe0f43": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "2ec3dc15-72a2-43b3-a710-3164f5efde14",
+            "children": [
+                "ca57e37e-afe9-479f-94b0-de6c252b7b21"
+            ],
+            "position": [
+                0.054,
+                0.324,
+                -0.0126
+            ],
+            "rotation": [
+                -102.065,
+                -85.9145,
+                -0.0000479333
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "d0dfb71e-0453-4cf1-bde9-ac6af6fe0f43",
+            "name": "shoulder_L_06"
+        },
+        "ca57e37e-afe9-479f-94b0-de6c252b7b21": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "d0dfb71e-0453-4cf1-bde9-ac6af6fe0f43",
+            "children": [
+                "2728d5df-e18b-4d39-adcf-c6f72d2b83c9"
+            ],
+            "position": [
+                -5.79694e-9,
+                0.103339,
+                3.10538e-8
+            ],
+            "rotation": [
+                -140.988,
+                -6.14831,
+                174.176
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "ca57e37e-afe9-479f-94b0-de6c252b7b21",
+            "name": "upperarm_L_07"
+        },
+        "2728d5df-e18b-4d39-adcf-c6f72d2b83c9": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "ca57e37e-afe9-479f-94b0-de6c252b7b21",
+            "children": [
+                "ba248111-343a-41ba-a0b3-635597ff5786"
+            ],
+            "position": [
+                -2.04891e-8,
+                0.306191,
+                9.68575e-8
+            ],
+            "rotation": [
+                0.960471,
+                -1.33694,
+                3.7891
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "2728d5df-e18b-4d39-adcf-c6f72d2b83c9",
+            "name": "lowerarm_L_08"
+        },
+        "ba248111-343a-41ba-a0b3-635597ff5786": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "2728d5df-e18b-4d39-adcf-c6f72d2b83c9",
+            "children": [
+                "1649ae91-158d-42dd-b3f4-c6b677a64b24",
+                "18db317f-ee33-49d4-9a16-f2156bf92058",
+                "45ba62a5-5845-44a8-9102-ca5d2f0e3398"
+            ],
+            "position": [
+                3.0268e-9,
+                0.32418,
+                -1.234e-8
+            ],
+            "rotation": [
+                -0.508704,
+                0.63522,
+                -1.84577
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "ba248111-343a-41ba-a0b3-635597ff5786",
+            "name": "hand_L_09"
+        },
+        "1649ae91-158d-42dd-b3f4-c6b677a64b24": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "ba248111-343a-41ba-a0b3-635597ff5786",
+            "children": [
+                "39a8d94a-1b01-4b11-b6e0-7987ea0a0617"
+            ],
+            "position": [
+                -0.0243,
+                0.108,
+                -0.00179987
+            ],
+            "rotation": [
+                6.01934,
+                -4.57988,
+                4.51761
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "1649ae91-158d-42dd-b3f4-c6b677a64b24",
+            "name": "index1_L_010"
+        },
+        "39a8d94a-1b01-4b11-b6e0-7987ea0a0617": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "1649ae91-158d-42dd-b3f4-c6b677a64b24",
+            "children": [
+                "db3ba41f-c6f9-4384-8c77-f9f597861667"
+            ],
+            "position": [
+                -1.16415e-9,
+                0.04752,
+                1.65471e-7
+            ],
+            "rotation": [
+                9.96729,
+                -0.0925189,
+                -0.827345
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "39a8d94a-1b01-4b11-b6e0-7987ea0a0617",
+            "name": "index2_L_011"
+        },
+        "db3ba41f-c6f9-4384-8c77-f9f597861667": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "39a8d94a-1b01-4b11-b6e0-7987ea0a0617",
+            "children": [],
+            "position": [
+                1.17579e-8,
+                0.039204,
+                -1.26427e-7
+            ],
+            "rotation": [
+                11.9579,
+                -0.316665,
+                -1.07965
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "db3ba41f-c6f9-4384-8c77-f9f597861667",
+            "name": "index3_L_012"
+        },
+        "18db317f-ee33-49d4-9a16-f2156bf92058": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "ba248111-343a-41ba-a0b3-635597ff5786",
+            "children": [
+                "71200244-539b-4337-845d-05c9261e82f5"
+            ],
+            "position": [
+                0.0243,
+                0.108,
+                -0.00179996
+            ],
+            "rotation": [
+                6.01914,
+                -4.56486,
+                -6.48081
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "18db317f-ee33-49d4-9a16-f2156bf92058",
+            "name": "pinkie1_L_013"
+        },
+        "71200244-539b-4337-845d-05c9261e82f5": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "18db317f-ee33-49d4-9a16-f2156bf92058",
+            "children": [
+                "30635a80-5907-4c8b-aca7-7606ed0ab206"
+            ],
+            "position": [
+                -9.31323e-10,
+                0.0432001,
+                -4.94183e-8
+            ],
+            "rotation": [
+                9.96775,
+                -0.0791861,
+                -0.822329
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "71200244-539b-4337-845d-05c9261e82f5",
+            "name": "pinkie2_L_014"
+        },
+        "30635a80-5907-4c8b-aca7-7606ed0ab206": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "71200244-539b-4337-845d-05c9261e82f5",
+            "children": [],
+            "position": [
+                -5.58794e-9,
+                0.03564,
+                6.37956e-8
+            ],
+            "rotation": [
+                11.9583,
+                -0.295843,
+                -1.06913
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "30635a80-5907-4c8b-aca7-7606ed0ab206",
+            "name": "pinkie3_L_015"
+        },
+        "45ba62a5-5845-44a8-9102-ca5d2f0e3398": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "ba248111-343a-41ba-a0b3-635597ff5786",
+            "children": [
+                "3dc8855e-b42f-46f0-a199-fc446ce8cde6"
+            ],
+            "position": [
+                -0.0432,
+                0.0395999,
+                0.00540014
+            ],
+            "rotation": [
+                15.0635,
+                -2.76849,
+                53.0014
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "45ba62a5-5845-44a8-9102-ca5d2f0e3398",
+            "name": "thumb1_L_016"
+        },
+        "3dc8855e-b42f-46f0-a199-fc446ce8cde6": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "45ba62a5-5845-44a8-9102-ca5d2f0e3398",
+            "children": [
+                "d3bca28d-dfe2-4c7e-9864-d49c0232c21c"
+            ],
+            "position": [
+                1.67638e-8,
+                0.0432,
+                2.70084e-8
+            ],
+            "rotation": [
+                3.72631,
+                -9.79708,
+                -30.6133
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "3dc8855e-b42f-46f0-a199-fc446ce8cde6",
+            "name": "thumb2_L_017"
+        },
+        "d3bca28d-dfe2-4c7e-9864-d49c0232c21c": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "3dc8855e-b42f-46f0-a199-fc446ce8cde6",
+            "children": [],
+            "position": [
+                -7.26432e-8,
+                0.036,
+                -1.546e-7
+            ],
+            "rotation": [
+                7.85947,
+                -5.6335,
+                -15.9285
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "d3bca28d-dfe2-4c7e-9864-d49c0232c21c",
+            "name": "thumb3_L_018"
+        },
+        "ac5469fb-2cba-4191-a469-7889b533e96e": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "2ec3dc15-72a2-43b3-a710-3164f5efde14",
+            "children": [
+                "68077cb9-b23f-4eac-b7b2-75df9fd6dc61"
+            ],
+            "position": [
+                -0.054,
+                0.324,
+                -0.0126
+            ],
+            "rotation": [
+                -102.065,
+                85.9145,
+                0.0000479333
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "ac5469fb-2cba-4191-a469-7889b533e96e",
+            "name": "shoulder_R_019"
+        },
+        "68077cb9-b23f-4eac-b7b2-75df9fd6dc61": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "ac5469fb-2cba-4191-a469-7889b533e96e",
+            "children": [
+                "7d98c6e5-b454-4647-93f0-8c6b4fc5a5a3"
+            ],
+            "position": [
+                5.79694e-9,
+                0.103339,
+                3.10538e-8
+            ],
+            "rotation": [
+                -140.988,
+                6.14831,
+                -174.176
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "68077cb9-b23f-4eac-b7b2-75df9fd6dc61",
+            "name": "upperarm_R_020"
+        },
+        "7d98c6e5-b454-4647-93f0-8c6b4fc5a5a3": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "68077cb9-b23f-4eac-b7b2-75df9fd6dc61",
+            "children": [
+                "e2b0b843-8429-4116-9da7-f3a98ad74625"
+            ],
+            "position": [
+                1.49012e-8,
+                0.306191,
+                6.56582e-8
+            ],
+            "rotation": [
+                0.960473,
+                1.33695,
+                -3.7891
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "7d98c6e5-b454-4647-93f0-8c6b4fc5a5a3",
+            "name": "lowerarm_R_021"
+        },
+        "e2b0b843-8429-4116-9da7-f3a98ad74625": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "7d98c6e5-b454-4647-93f0-8c6b4fc5a5a3",
+            "children": [
+                "c3078761-c38c-443f-b4a9-1681e5cb1fec",
+                "3393def1-3c77-47a2-b23d-e5b7b8d4758c",
+                "e605aefd-e65b-47a6-b005-8ac04bb60a2b"
+            ],
+            "position": [
+                4.42378e-9,
+                0.32418,
+                3.14321e-8
+            ],
+            "rotation": [
+                -0.508701,
+                -0.635223,
+                1.84577
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "e2b0b843-8429-4116-9da7-f3a98ad74625",
+            "name": "hand_R_022"
+        },
+        "c3078761-c38c-443f-b4a9-1681e5cb1fec": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "e2b0b843-8429-4116-9da7-f3a98ad74625",
+            "children": [
+                "b7a202f4-835b-4319-baf2-3680395fa562"
+            ],
+            "position": [
+                0.0243,
+                0.108,
+                -0.0017999
+            ],
+            "rotation": [
+                6.01934,
+                4.57988,
+                -4.51761
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "c3078761-c38c-443f-b4a9-1681e5cb1fec",
+            "name": "index1_R_023"
+        },
+        "b7a202f4-835b-4319-baf2-3680395fa562": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "c3078761-c38c-443f-b4a9-1681e5cb1fec",
+            "children": [
+                "284f0fbd-e1fe-467b-bf7a-6cbe4942bdbe"
+            ],
+            "position": [
+                6.63567e-9,
+                0.0475201,
+                3.50938e-8
+            ],
+            "rotation": [
+                9.96729,
+                0.0925188,
+                0.827345
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "b7a202f4-835b-4319-baf2-3680395fa562",
+            "name": "index2_R_024"
+        },
+        "284f0fbd-e1fe-467b-bf7a-6cbe4942bdbe": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "b7a202f4-835b-4319-baf2-3680395fa562",
+            "children": [],
+            "position": [
+                -1.32713e-8,
+                0.039204,
+                -5.00604e-8
+            ],
+            "rotation": [
+                11.9579,
+                0.316665,
+                1.07965
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "284f0fbd-e1fe-467b-bf7a-6cbe4942bdbe",
+            "name": "index3_R_025"
+        },
+        "3393def1-3c77-47a2-b23d-e5b7b8d4758c": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "e2b0b843-8429-4116-9da7-f3a98ad74625",
+            "children": [
+                "e5beccda-fee0-498c-a61e-d99885901851"
+            ],
+            "position": [
+                -0.0243,
+                0.108,
+                -0.00179997
+            ],
+            "rotation": [
+                6.01913,
+                4.56486,
+                6.48081
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "3393def1-3c77-47a2-b23d-e5b7b8d4758c",
+            "name": "pinkie1_R_026"
+        },
+        "e5beccda-fee0-498c-a61e-d99885901851": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "3393def1-3c77-47a2-b23d-e5b7b8d4758c",
+            "children": [
+                "ccf3f5c7-22e3-4b7a-8681-0140162ac34b"
+            ],
+            "position": [
+                1.86265e-9,
+                0.0432001,
+                5.92554e-8
+            ],
+            "rotation": [
+                9.96775,
+                0.0791866,
+                0.822327
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "e5beccda-fee0-498c-a61e-d99885901851",
+            "name": "pinkie2_R_027"
+        },
+        "ccf3f5c7-22e3-4b7a-8681-0140162ac34b": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "e5beccda-fee0-498c-a61e-d99885901851",
+            "children": [],
+            "position": [
+                7.45058e-9,
+                0.03564,
+                -6.98492e-10
+            ],
+            "rotation": [
+                11.9583,
+                0.295843,
+                1.06913
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "ccf3f5c7-22e3-4b7a-8681-0140162ac34b",
+            "name": "pinkie3_R_028"
+        },
+        "e605aefd-e65b-47a6-b005-8ac04bb60a2b": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "e2b0b843-8429-4116-9da7-f3a98ad74625",
+            "children": [
+                "30e898be-f271-445c-b21f-ae04c27ae01d"
+            ],
+            "position": [
+                0.0432,
+                0.0395998,
+                0.00540013
+            ],
+            "rotation": [
+                15.0635,
+                2.76849,
+                -53.0014
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "e605aefd-e65b-47a6-b005-8ac04bb60a2b",
+            "name": "thumb1_R_029"
+        },
+        "30e898be-f271-445c-b21f-ae04c27ae01d": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "e605aefd-e65b-47a6-b005-8ac04bb60a2b",
+            "children": [
+                "7cd26e36-e694-4fd1-a1b1-ec77b1f992db"
+            ],
+            "position": [
+                1.49012e-8,
+                0.0432,
+                -4.00469e-8
+            ],
+            "rotation": [
+                3.72631,
+                9.79709,
+                30.6133
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "30e898be-f271-445c-b21f-ae04c27ae01d",
+            "name": "thumb2_R_030"
+        },
+        "7cd26e36-e694-4fd1-a1b1-ec77b1f992db": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "30e898be-f271-445c-b21f-ae04c27ae01d",
+            "children": [],
+            "position": [
+                7.45058e-8,
+                0.036,
+                -3.91155e-8
+            ],
+            "rotation": [
+                7.85948,
+                5.63349,
+                15.9285
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "7cd26e36-e694-4fd1-a1b1-ec77b1f992db",
+            "name": "thumb3_R_031"
+        },
+        "78e9f3e0-8771-46db-abbf-31fbbfdc5d1e": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "d6c1299c-a0f3-47c4-b187-b2518b8dd638",
+            "children": [],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {
+                "render": {
+                    "enabled": true,
+                    "type": "asset",
+                    "asset": 322908750,
+                    "materialAssets": [
+                        322908745
+                    ],
+                    "layers": [
+                        0
+                    ],
+                    "batchGroupId": null,
+                    "castShadows": true,
+                    "castShadowsLightmap": true,
+                    "receiveShadows": true,
+                    "lightmapped": false,
+                    "lightmapSizeMultiplier": 1,
+                    "isStatic": false,
+                    "rootBone": "4c2d8a7d-b2b4-4652-a627-4fc4f9b52b9c",
+                    "aabbCenter": null,
+                    "aabbHalfExtents": null,
+                    "shadowCascadeMask": 255
+                }
+            },
+            "resource_id": "78e9f3e0-8771-46db-abbf-31fbbfdc5d1e",
+            "name": "Object_7"
+        },
+        "5884469e-4c10-475a-bdaa-c59d6a1630e3": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "d6c1299c-a0f3-47c4-b187-b2518b8dd638",
+            "children": [],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {
+                "render": {
+                    "enabled": true,
+                    "type": "asset",
+                    "asset": 322908751,
+                    "materialAssets": [
+                        322908747
+                    ],
+                    "layers": [
+                        0
+                    ],
+                    "batchGroupId": null,
+                    "castShadows": true,
+                    "castShadowsLightmap": true,
+                    "receiveShadows": true,
+                    "lightmapped": false,
+                    "lightmapSizeMultiplier": 1,
+                    "isStatic": false,
+                    "rootBone": "4c2d8a7d-b2b4-4652-a627-4fc4f9b52b9c",
+                    "aabbCenter": null,
+                    "aabbHalfExtents": null,
+                    "shadowCascadeMask": 255
+                }
+            },
+            "resource_id": "5884469e-4c10-475a-bdaa-c59d6a1630e3",
+            "name": "Object_8"
+        },
+        "85908658-aef5-482c-b8ee-25ff16e7b191": {
+            "enabled": true,
+            "template": null,
+            "tags": [],
+            "parent": "d6c1299c-a0f3-47c4-b187-b2518b8dd638",
+            "children": [],
+            "position": [
+                7.68341e-7,
+                -0.00000111759,
+                3.72529e-7
+            ],
+            "rotation": [
+                -90,
+                -4.26887e-7,
+                -8.00412e-8
+            ],
+            "scale": [
+                100,
+                100,
+                100
+            ],
+            "template_id": null,
+            "template_ent_ids": null,
+            "components": {},
+            "resource_id": "85908658-aef5-482c-b8ee-25ff16e7b191",
+            "name": "Object_6"
+        },
+        "b51edc8b-9bbb-47a9-8205-f9476855ca7f": {
+            "name": "Box",
+            "tags": [],
+            "enabled": true,
+            "resource_id": "b51edc8b-9bbb-47a9-8205-f9476855ca7f",
+            "parent": "e8ae4254-6751-11e5-bd2a-8438356164ca",
+            "children": [],
+            "position": [
+                0,
+                -1,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                25,
+                1,
+                25
+            ],
+            "components": {
+                "render": {
+                    "enabled": true,
+                    "type": "box",
+                    "asset": null,
+                    "materialAssets": [
+                        322906783
+                    ],
+                    "layers": [
+                        0
+                    ],
+                    "batchGroupId": null,
+                    "castShadows": true,
+                    "castShadowsLightmap": true,
+                    "receiveShadows": true,
+                    "lightmapped": false,
+                    "lightmapSizeMultiplier": 1,
+                    "isStatic": false,
+                    "rootBone": null,
+                    "aabbCenter": null,
+                    "aabbHalfExtents": null,
+                    "shadowCascadeMask": 255
+                },
+                "collision": {
+                    "enabled": true,
+                    "type": "box",
+                    "halfExtents": [
+                        12.5,
+                        0.5,
+                        12.5
+                    ],
+                    "radius": 0.5,
+                    "axis": 1,
+                    "height": 2,
+                    "convexHull": false,
+                    "asset": null,
+                    "renderAsset": null,
+                    "linearOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "angularOffset": [
+                        0,
+                        0,
+                        0
+                    ]
+                }
+            },
+            "template": null,
+            "template_id": null,
+            "template_ent_ids": null
+        },
+        "a13b9db9-5240-4af0-b5f3-4fdc3e51bc15": {
+            "name": "Cylinder",
+            "tags": [],
+            "enabled": true,
+            "resource_id": "a13b9db9-5240-4af0-b5f3-4fdc3e51bc15",
+            "parent": "e8ae4254-6751-11e5-bd2a-8438356164ca",
+            "children": [],
+            "position": [
+                0,
+                -0.26124841782709723,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                0.5,
+                1
+            ],
+            "components": {
+                "render": {
+                    "enabled": true,
+                    "type": "cylinder",
+                    "asset": null,
+                    "materialAssets": [
+                        null
+                    ],
+                    "layers": [
+                        0
+                    ],
+                    "batchGroupId": null,
+                    "castShadows": true,
+                    "castShadowsLightmap": true,
+                    "receiveShadows": true,
+                    "lightmapped": false,
+                    "lightmapSizeMultiplier": 1,
+                    "isStatic": false,
+                    "rootBone": null,
+                    "aabbCenter": null,
+                    "aabbHalfExtents": null,
+                    "shadowCascadeMask": 255
+                },
+                "collision": {
+                    "enabled": true,
+                    "type": "cylinder",
+                    "halfExtents": [
+                        0.6132630972698199,
+                        0.26471998359466287,
+                        0.4236558611928628
+                    ],
+                    "radius": 0.5,
+                    "axis": 1,
+                    "height": 0.5,
+                    "convexHull": false,
+                    "asset": null,
+                    "renderAsset": null,
+                    "linearOffset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "angularOffset": [
+                        0,
+                        0,
+                        0
+                    ]
+                }
+            },
+            "template": null,
+            "template_id": null,
+            "template_ent_ids": null
+        },
+        "de4f5187-5704-4eed-8b4f-bd0077965e8d": {
+            "name": "2D Screen",
+            "tags": [],
+            "enabled": true,
+            "resource_id": "de4f5187-5704-4eed-8b4f-bd0077965e8d",
+            "parent": "e8ae4254-6751-11e5-bd2a-8438356164ca",
+            "children": [
+                "d6a9848d-790e-41be-aa77-15b292f9b857"
+            ],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "components": {
+                "screen": {
+                    "enabled": true,
+                    "screenSpace": true,
+                    "scaleMode": "blend",
+                    "scaleBlend": 0.5,
+                    "resolution": [
+                        1280,
+                        720
+                    ],
+                    "referenceResolution": [
+                        1280,
+                        720
+                    ],
+                    "priority": 0
+                }
+            },
+            "template": null,
+            "template_id": null,
+            "template_ent_ids": null
+        },
+        "d6a9848d-790e-41be-aa77-15b292f9b857": {
+            "name": "VR",
+            "tags": [],
+            "enabled": true,
+            "resource_id": "d6a9848d-790e-41be-aa77-15b292f9b857",
+            "parent": "de4f5187-5704-4eed-8b4f-bd0077965e8d",
+            "children": [
+                "f24401d6-270a-4b00-9f98-4241698a0973"
+            ],
+            "position": [
+                0,
+                -250,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                10,
+                4,
+                1
+            ],
+            "components": {
+                "button": {
+                    "enabled": true,
+                    "active": true,
+                    "imageEntity": "d6a9848d-790e-41be-aa77-15b292f9b857",
+                    "hitPadding": [
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "transitionMode": 0,
+                    "hoverTint": [
+                        0.9372549019607843,
+                        0.35294117647058826,
+                        0.35294117647058826,
+                        1
+                    ],
+                    "pressedTint": [
+                        1,
+                        0,
+                        0,
+                        1
+                    ],
+                    "inactiveTint": [
+                        1,
+                        0.6941176470588235,
+                        0.6941176470588235,
+                        1
+                    ],
+                    "fadeDuration": 0,
+                    "hoverSpriteAsset": null,
+                    "hoverSpriteFrame": 0,
+                    "pressedSpriteAsset": null,
+                    "pressedSpriteFrame": 0,
+                    "inactiveSpriteAsset": null,
+                    "inactiveSpriteFrame": 0,
+                    "hoverTextureAsset": null,
+                    "pressedTextureAsset": null,
+                    "inactiveTextureAsset": null
+                },
+                "element": {
+                    "enabled": true,
+                    "type": "image",
+                    "anchor": [
+                        0.5,
+                        0.5,
+                        0.5,
+                        0.5
+                    ],
+                    "pivot": [
+                        0.5,
+                        0.5
+                    ],
+                    "text": "",
+                    "key": null,
+                    "fontAsset": 322906778,
+                    "fontSize": 32,
+                    "minFontSize": 8,
+                    "maxFontSize": 32,
+                    "autoFitWidth": false,
+                    "autoFitHeight": false,
+                    "maxLines": null,
+                    "lineHeight": 32,
+                    "wrapLines": true,
+                    "justify": false,
+                    "spacing": 1,
+                    "letterSpacing": 0,
+                    "color": [
+                        0.47843137254901963,
+                        0.23137254901960785,
+                        0.23137254901960785
+                    ],
+                    "opacity": 1,
+                    "textureAsset": null,
+                    "spriteAsset": null,
+                    "spriteFrame": 0,
+                    "pixelsPerUnit": null,
+                    "width": 32,
+                    "height": 32,
+                    "margin": [
+                        -16,
+                        -266,
+                        -16,
+                        234
+                    ],
+                    "alignment": [
+                        0.5,
+                        0.5
+                    ],
+                    "outlineColor": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "outlineThickness": 0,
+                    "shadowColor": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "shadowOffset": [
+                        0,
+                        0
+                    ],
+                    "rect": [
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "materialAsset": null,
+                    "autoWidth": false,
+                    "autoHeight": false,
+                    "fitMode": "stretch",
+                    "useInput": true,
+                    "batchGroupId": 100000,
+                    "mask": false,
+                    "layers": [
+                        4
+                    ],
+                    "enableMarkup": false
+                },
+                "script": {
+                    "enabled": true,
+                    "order": [
+                        "enterVR"
+                    ],
+                    "scripts": {
+                        "enterVR": {
+                            "enabled": true,
+                            "attributes": {
+                                "button": "d6a9848d-790e-41be-aa77-15b292f9b857",
+                                "vrCamera": "45c5f318-418c-4856-97b0-314d471caedb"
+                            }
+                        }
+                    }
+                }
+            },
+            "template": null,
+            "template_id": null,
+            "template_ent_ids": null
+        },
+        "f24401d6-270a-4b00-9f98-4241698a0973": {
+            "name": "Enter VR",
+            "tags": [],
+            "enabled": true,
+            "resource_id": "f24401d6-270a-4b00-9f98-4241698a0973",
+            "parent": "d6a9848d-790e-41be-aa77-15b292f9b857",
+            "children": [],
+            "position": [
+                0,
+                0,
+                0
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scale": [
+                1,
+                1,
+                1
+            ],
+            "components": {
+                "element": {
+                    "enabled": true,
+                    "type": "text",
+                    "anchor": [
+                        0.5,
+                        0.5,
+                        0.5,
+                        0.5
+                    ],
+                    "pivot": [
+                        0.5,
+                        0.5
+                    ],
+                    "text": "Enter VR",
+                    "key": null,
+                    "fontAsset": 322906778,
+                    "fontSize": 32,
+                    "minFontSize": 8,
+                    "maxFontSize": 32,
+                    "autoFitWidth": true,
+                    "autoFitHeight": true,
+                    "maxLines": null,
+                    "lineHeight": 32,
+                    "wrapLines": true,
+                    "justify": false,
+                    "spacing": 1,
+                    "letterSpacing": 0,
+                    "color": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "opacity": 1,
+                    "textureAsset": null,
+                    "spriteAsset": null,
+                    "spriteFrame": 0,
+                    "pixelsPerUnit": null,
+                    "width": 32,
+                    "height": 32,
+                    "margin": [
+                        -16,
+                        -16,
+                        -16,
+                        -16
+                    ],
+                    "alignment": [
+                        0.5,
+                        0.5
+                    ],
+                    "outlineColor": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "outlineThickness": 0,
+                    "shadowColor": [
+                        0,
+                        0,
+                        0,
+                        1
+                    ],
+                    "shadowOffset": [
+                        0,
+                        0
+                    ],
+                    "rect": [
+                        0,
+                        0,
+                        1,
+                        1
+                    ],
+                    "materialAsset": null,
+                    "autoWidth": false,
+                    "autoHeight": false,
+                    "fitMode": "stretch",
+                    "useInput": false,
+                    "batchGroupId": null,
+                    "mask": false,
+                    "layers": [
+                        4
+                    ],
+                    "enableMarkup": false
+                }
+            },
+            "template": null,
+            "template_id": null,
+            "template_ent_ids": null
+        }
+    },
+    "checkpoint_id": "60f99cce-c2e4-48ab-947a-76de9197c4ec",
+    "branch_id": "70b99c52-b8f7-464f-99a6-55bf06f8815d",
+    "schema_version": 1,
+    "id": 2716009
+}
